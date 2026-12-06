@@ -1,0 +1,5 @@
+# A capture holds personal details. It belongs in your PRIVATE profile repo, never here.
+basestation-capture-*/
+captures/
+*.capture.tar.gz
+.DS_Store
