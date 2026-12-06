@@ -27,7 +27,7 @@ Migration Assistant copies *everything*: six years of apps you never open, broke
 Download it, read it (it's short and commented), then run it:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/OWNER/basestation/main/capture.sh -o capture.sh
+curl -fsSL https://raw.githubusercontent.com/ravikumar191191/basestation/main/capture.sh -o capture.sh
 ```
 
 ```bash
@@ -37,7 +37,7 @@ bash capture.sh
 It takes 2–10 minutes and writes a folder to your home directory. Start with `SUMMARY.md` inside it. To send the capture to your **private** profile repo:
 
 ```bash
-bash capture.sh --push OWNER/basestation-profile --from ~/basestation-capture-<mac>-<date>
+bash capture.sh --push ravikumar191191/basestation-profile --from ~/basestation-capture-<mac>-<date>
 ```
 
 macOS may ask Terminal for access to Desktop, Documents and Downloads (to measure folder sizes) and to control System Events (to list login items). Both are optional. Say no and those parts are skipped.
@@ -53,15 +53,15 @@ bash curate.sh path/to/capture path/to/basestation-profile --target intel
 ## Step 3: restore on the new Mac
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/OWNER/basestation/main/restore.sh -o restore.sh
+curl -fsSL https://raw.githubusercontent.com/ravikumar191191/basestation/main/restore.sh -o restore.sh
 ```
 
 ```bash
-bash restore.sh --dry-run --profile OWNER/basestation-profile
+bash restore.sh --dry-run --profile ravikumar191191/basestation-profile
 ```
 
 ```bash
-bash restore.sh --profile OWNER/basestation-profile
+bash restore.sh --profile ravikumar191191/basestation-profile
 ```
 
 Every sign-in and question comes first, in about 15 minutes. Then it says **"You can walk away now"** and installs on its own. It ends with a guided sign-in checklist and a report. Rerun it any time: finished steps are skipped. `--only STEP` reruns one step, `--list` shows progress, and `--doctor` checks this Mac against the profile.
